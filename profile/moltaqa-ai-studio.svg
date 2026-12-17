@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Moltaqa AI — Production AI Engineering Studio by Eng. Ahmed Assem</title>
+  <desc id="desc">Animated Moltaqa AI organization command center banner connecting all 6 flagship AI systems (Alzoq Alraqy AI, Pays You AI, Coolify Deploy Skill, Sijli Ceph AI, Dobra AI, and Lyla WhatsApp Agent) around a glowing central Moltaqa Violet orbital core by Eng. Ahmed Assem.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090414"/>
+      <stop offset="50%" stop-color="#1A0B38"/>
+      <stop offset="100%" stop-color="#0C0F24"/>
+    </linearGradient>
+
+    <radialGradient id="coreAura" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090414" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="35%" stop-color="#A855F7"/>
+      <stop offset="70%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect width="1200" height="620" rx="28"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      @keyframes orbitSpin {
+        to { stroke-dashoffset: -120; }
+      }
+      @keyframes pulseCore {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes pipeOut {
+        to { stroke-dashoffset: -36; }
+      }
+
+      .orbit-1 { stroke-dasharray: 10 8; animation: orbitSpin 8s linear infinite; }
+      .orbit-2 { stroke-dasharray: 4 10; animation: orbitSpin 12s linear infinite reverse; }
+      .core-breathe { animation: pulseCore 3.6s ease-in-out infinite; }
+      .conduit { stroke-dasharray: 6 6; animation: pipeOut 1.8s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="620" fill="url(#bg)"/>
+    <rect width="1200" height="620" fill="url(#coreAura)" class="core-breathe"/>
+
+    <!-- Top Studio Header -->
+    <g transform="translate(54, 34)">
+      <rect x="0" y="0" width="268" height="32" rx="16" fill="#2A1254" stroke="#A855F7" stroke-opacity="0.6"/>
+      <circle cx="18" cy="16" r="4.5" fill="#10B981" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="21" fill="#E9D5FF" font-size="12" font-weight="700" letter-spacing="1.4" class="mono">MOLTAQA SOFTWARE HOUSE</text>
+
+      <g transform="translate(814, 0)">
+        <rect x="0" y="0" width="278" height="32" rx="16" fill="#170C30" stroke="#C084FC" stroke-opacity="0.5"/>
+        <text x="139" y="21" text-anchor="middle" fill="#E9D5FF" font-size="12" font-weight="700" class="mono">Eng. Ahmed Assem · AI Engineer</text>
+      </g>
+    </g>
+
+    <!-- Title Banner -->
+    <g transform="translate(600, 108)" text-anchor="middle">
+      <text x="0" y="0" fill="#FFFFFF" font-size="46" font-weight="800" letter-spacing="-1" class="sans">Moltaqa AI Engineering Studio</text>
+      <rect x="-170" y="12" width="340" height="4" rx="2" fill="url(#brandGrad)"/>
+      <text x="0" y="40" fill="#C4B5FD" font-size="16" class="sans">Production Conversational AI · Offline KYB OCR · Medical Vision · WhatsApp Automation · Coolify DevOps</text>
+    </g>
+
+    <!-- ANIMATED ENERGY CONDUITS FROM CENTRAL CORE (600, 382) TO ALL 6 SYSTEMS -->
+    <g fill="none" stroke-width="1.8">
+      <!-- Left 3 Conduits -->
+      <path d="M 488 340 C 430 340, 420 248, 366 248" stroke="#10B981" stroke-opacity="0.65" class="conduit"/>
+      <path d="M 476 382 L 366 382" stroke="#C084FC" stroke-opacity="0.65" class="conduit"/>
+      <path d="M 488 424 C 430 424, 420 516, 366 516" stroke="#38BDF8" stroke-opacity="0.65" class="conduit"/>
+
+      <!-- Right 3 Conduits -->
+      <path d="M 712 340 C 770 340, 780 248, 834 248" stroke="#06B6D4" stroke-opacity="0.65" class="conduit"/>
+      <path d="M 724 382 L 834 382" stroke="#F59E0B" stroke-opacity="0.65" class="conduit"/>
+      <path d="M 712 424 C 770 424, 780 516, 834 516" stroke="#EC4899" stroke-opacity="0.65" class="conduit"/>
+
+      <!-- Traveling Signal Orbs -->
+      <circle r="4" fill="#34D399" filter="url(#glow)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 488 340 C 430 340, 420 248, 366 248"/></circle>
+      <circle r="4" fill="#E879F9" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M 476 382 L 366 382"/></circle>
+      <circle r="4" fill="#38BDF8" filter="url(#glow)"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 488 424 C 430 424, 420 516, 366 516"/></circle>
+      <circle r="4" fill="#22D3EE" filter="url(#glow)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 712 340 C 770 340, 780 248, 834 248"/></circle>
+      <circle r="4" fill="#FBBF24" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M 724 382 L 834 382"/></circle>
+      <circle r="4" fill="#F472B6" filter="url(#glow)"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 712 424 C 770 424, 780 516, 834 516"/></circle>
+    </g>
+
+    <!-- CENTRAL GLOWING ORBITAL MOLTAQA CORE -->
+    <g transform="translate(600, 382)">
+      <circle cx="0" cy="0" r="118" fill="none" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.5" class="orbit-2"/>
+      <circle cx="0" cy="0" r="98" fill="#130829" stroke="#C084FC" stroke-width="2.5" class="orbit-1" filter="url(#glow)"/>
+      <circle cx="0" cy="0" r="82" fill="#1C0C3E" stroke="#A855F7" stroke-opacity="0.5"/>
+      <text x="0" y="-12" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="800" letter-spacing="1" class="sans">MOLTAQA</text>
+      <text x="0" y="14" text-anchor="middle" fill="#E9D5FF" font-size="14" font-weight="700" letter-spacing="2.4" class="mono">AI CORE</text>
+      <rect x="-48" y="28" width="96" height="22" rx="11" fill="#064E3B" stroke="#10B981"/>
+      <text x="0" y="43" text-anchor="middle" fill="#6EE7B7" font-size="10" font-weight="800" class="mono">6 SYSTEMS</text>
+    </g>
+
+    <!-- LEFT 3 REPO NODES -->
+    <g transform="translate(54, 198)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#10B981" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#10B981"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Alzoq Alraqy AI</text>
+      <text x="20" y="58" fill="#A7F3D0" font-size="12" class="mono">WS Concierge · RS256 · k-NN</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Arabic/English shopping · 48/48 tests</text>
+    </g>
+
+    <g transform="translate(54, 332)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#C084FC" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#C084FC"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Pays You AI</text>
+      <text x="20" y="58" fill="#E9D5FF" font-size="12" class="mono">Offline ONNX OCR · IBAN MOD-97</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Zero-LLM Saudi KYB &amp; SAMA engine</text>
+    </g>
+
+    <g transform="translate(54, 466)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#38BDF8" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#38BDF8"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Coolify Deploy Skill</text>
+      <text x="20" y="58" fill="#BAE6FD" font-size="12" class="mono">Docker Guardrails · Validator CLI</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Company-wide OOM &amp; health standards</text>
+    </g>
+
+    <!-- RIGHT 3 REPO NODES -->
+    <g transform="translate(834, 198)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#06B6D4" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#06B6D4"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Sijli Ceph AI</text>
+      <text x="20" y="58" fill="#67E8F9" font-size="12" class="mono">19-Landmark X-Ray Vision API</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Orthodontic tracing &amp; SNA/SNB/ANB</text>
+    </g>
+
+    <g transform="translate(834, 332)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#F59E0B" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#F59E0B"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Dobra AI</text>
+      <text x="20" y="58" fill="#FDE68A" font-size="12" class="mono">Generative Die-Cut Sticker API</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Alpha PNG cutout packs &amp; FastAPI</text>
+    </g>
+
+    <g transform="translate(834, 466)">
+      <rect width="312" height="100" rx="18" fill="#130928" stroke="#EC4899" stroke-width="1.5"/>
+      <circle cx="24" cy="28" r="5" fill="#EC4899"/>
+      <text x="38" y="33" fill="#FFFFFF" font-size="16" font-weight="800" class="sans">Lyla WhatsApp Agent</text>
+      <text x="20" y="58" fill="#FBCFE8" font-size="12" class="mono">57-Node n8n · Handover · SSR</text>
+      <text x="20" y="80" fill="#C4B5FD" font-size="12" class="sans">Instant human takeover &amp; WAL deploy</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="618" rx="28" fill="none" stroke="url(#brandGrad)" stroke-opacity="0.48" stroke-width="2"/>
+  </g>
+</svg>
